@@ -2,6 +2,8 @@ OsgEarth编译坑：
 
 错误现象：
 
+
+
 解决方法：去掉 osgdb_fastdxt 库
 
 错误现象：freetype等相关函数链接报错
